@@ -1,5 +1,8 @@
 # Cambios
 
+## [0.12.4]
+- **Arreglo**: con la verificación en dos pasos activada, las ventanas «Actualizar» y «Descargar copia completa» podían no mostrar la casilla del código (si no habías pasado antes por Ajustes o Seguridad) y siempre daban error. Ahora la muestran siempre que hace falta. Si actualizas desde una versión anterior y no te sale la casilla, abre primero Ajustes y vuelve a Sistema.
+
 ## [0.12.3]
 - **Arreglo**: abrir la página Sistema marcaba cambios sin aplicar que no existían. Por eso «Hacer una copia ahora» se quedaba desactivado y Certificados podía pedir aplicar cambios antes de emitir o renovar. Las copias automáticas no estaban afectadas.
 
