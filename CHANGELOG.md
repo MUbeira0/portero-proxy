@@ -1,5 +1,8 @@
 # Cambios
 
+## [0.12.3]
+- **Arreglo**: abrir la página Sistema marcaba cambios sin aplicar que no existían. Por eso «Hacer una copia ahora» se quedaba desactivado y Certificados podía pedir aplicar cambios antes de emitir o renovar. Las copias automáticas no estaban afectadas.
+
 ## [0.12.2]
 - **Arreglo de verdad** del fallo de la 0.12.0: el problema no era el compilador de Rust sino la imagen de compilación (Ubuntu 26.04), cuyo compilador de C genera instrucciones AVX2/BMI2 en el código de curvas elípticas de TLS. En CPUs anteriores a 2013 Portero se cerraba al arrancar con TLS (el actualizador volvía solo a la versión anterior). La 0.12.1 seguía igual. Ahora se compila en Ubuntu 24.04 y para x86-64 básico, y se comprueba antes de publicar.
 
